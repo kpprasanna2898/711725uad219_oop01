@@ -1,20 +1,16 @@
-class Book:
+from item import Item
 
-    def __init__(self, title, author, copies):
-        self.title = title
-        self.author = author
-        self._copies = copies
 
-    @property
-    def available(self):
-        return self._copies
-
-    def borrow(self):
-        if self._copies > 0:
-            self._copies -= 1
+class Book(Item):
+    def __init__(self, title, author, copies=1):
+        super().__init__(title, author)
+        self.copies = copies
 
     def describe(self):
-        return f"{self.title} by {self.author} ({self.available} available)"
+        return f"{self.title} by {self.author} ({self.copies} available)"
+
+    def loan_days(self):
+        return 14
 
     @classmethod
     def from_line(cls, line):
