@@ -22,7 +22,7 @@ class Item(ABC):
             return NotImplemented
 
         return (
-            type(self) is type(other)
+            type(self) == type(other)
             and self.title == other.title
             and self.author == other.author
         )

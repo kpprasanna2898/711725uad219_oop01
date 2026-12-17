@@ -3,16 +3,16 @@
   "content_id": "oop-python",
   "content_version": "1.0.0",
   "course_commit": "b16f5f599dca6e979ff3e2cce0c94661d670561f",
-  "generated_at": "2026-12-17T10:30:28Z",
+  "generated_at": "2026-12-17T10:36:21Z",
   "installation_id": "517e30be-2517-4d97-98a4-3b22ea698c33",
   "integrity_flags": [],
-  "log_head_hash": "1e27653b75543f5de847987fe127fc8d3cf10d7144fbcea49bb5f1bf21161763",
-  "log_head_seq": 133,
-  "previous_commit": "baf5fe76345f5beb72e3d2f40ab0173f236f2729",
-  "previous_snapshot_hash": "ecb8917197ca54d07aff17dd486c70014c0ee3ecfdc02609361ace287a40c545",
+  "log_head_hash": "030719d58d299b259d9d7c51681485d937be0bea78ff1195b468e912f7296103",
+  "log_head_seq": 144,
+  "previous_commit": "54ae9f395bd40dad66f0f180bc8302227b85a188",
+  "previous_snapshot_hash": "c148305b4814bc7f1ef52080064042369e69641902b7e82ee2d559caf30a4e4f",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "3f6761a4-019d-4d6f-9897-2224b76fd0a2",
+  "snapshot_id": "5c689463-4dca-47d9-bad7-c2155835b4a4",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -31,6 +31,10 @@
       {
         "earned_at": "2026-12-17T08:21:35Z",
         "id": "module_mastered"
+      },
+      {
+        "earned_at": "2026-12-17T10:36:18Z",
+        "id": "course_complete"
       }
     ],
     "modules": [
@@ -750,8 +754,11 @@
           },
           {
             "activity_id": "m6-library-step6",
-            "attempts": 0,
-            "best_score": null,
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 2
+            },
             "passed": false
           },
           {
@@ -841,11 +848,14 @@
         ],
         "activities_passed": 10,
         "activities_total": 17,
-        "best_assessment": null,
+        "best_assessment": {
+          "max": 10000,
+          "score": 10000
+        },
         "module_id": "m6-advanced"
       }
     ],
-    "xp_total": 433
+    "xp_total": 448
   },
   "work_files": [
     "work/m1-classes-objects/m1-bank-account.py",
